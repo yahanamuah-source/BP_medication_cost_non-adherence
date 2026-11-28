@@ -14,7 +14,7 @@ I kept adults who reported hypertension in the past 12 months and were taking bl
 Among adults taking blood pressure medication, 6.9% of insured and 27.2% of uninsured adults reported cost-related non-adherence (weighted: 7.4% and 29.9%). Uninsured adults had higher odds of cost-related non-adherence than insured adults (OR 3.65, 95% CI 2.46–5.32), after adjusting for age and sex. Older adults (OR 0.97 per year of age, 95% CI 0.96–0.97) and men (OR 0.77, 95% CI 0.64–0.92) had lower odds.
 
 ## Figure
-![Figure : Cost-related non-adherence among adults taking blood pressure medication, by insurance status](figure1.png)
+![figure : Cost-related non-adherence among adults taking blood pressure medication, by insurance status](figure1.png)
 
 The figure shows the weighted percentage of adults reporting cost-related non-adherence among insured and uninsured adults. It puts the main result in one view. The gap between the two groups is large, and the uninsured group is about four times as high as the insured group. A figure makes this clear to a reader before they study the regression table, and it shows how the weighted estimates compare across the two groups. The bars show point estimates only, with no confidence intervals, and the uninsured group is small (n = 147), so the figure should be read together with the regression results above.
 
