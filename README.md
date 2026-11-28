@@ -1,4 +1,4 @@
-# BP-medication-cost-nonadherence
+# BP_medication_cost_non-adherence
 Self-directed R analysis of NHIS 2023: cost-related medication non-adherence among US adults taking blood pressure medication, by health insurance status.
 
 ## Question
