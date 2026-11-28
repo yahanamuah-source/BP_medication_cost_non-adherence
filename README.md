@@ -22,7 +22,7 @@ The figure shows the weighted percentage of adults reporting cost-related non-ad
 2. Adherence is self-reported, and the design is cross-sectional, so it cannot show cause.
 3. Income, type of medicine and drug price are not in the model, and they could explain part of the difference.
 4. Only 147 uninsured adults are in the sample, which is why the confidence interval is wide.
-5. The data do not show whether patients used branded or generic drugs.
+5. The data do not show whether patients used brand-name or generic drugs.
 
 ## Next steps
-Use the survey design variables and the `survey` package to get weighted confidence intervals, add income to the model, and compare results by type of medicine in a dataset with drug-level information.
+Use the survey design variables and the `survey` package to get weighted confidence intervals, add income to the model, and compare results by type of medicine in a dataset with drug-level information (drug name, brand-name/generic, out-of-pocket payment/price, fill history, etc.).
